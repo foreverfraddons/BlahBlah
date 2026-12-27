@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: |cffe0a87fBlah Blah|r
+## Notes: The main chat box, redrawn: your own tabs, links you can click, copy and search, loot folded into one line, and a mark where you left off.
+## Author: Fatedfr
+## Version: 0.1.0
+## SavedVariables: BlahBlahDB
+## IconTexture: Interface\AddOns\BlahBlah\Media\icon
+## OptionalDeps: CommandCenter
+## X-License: All rights reserved
+
+Kit\Core.lua
+Kit\Widgets.lua
+Kit\Arrange.lua
+Kit\Window.lua
+Lines.lua
+Main.lua

@@ -1,0 +1,9 @@
+package-as: BlahBlah
+
+move-folders:
+  BlahBlah/BlahBlah: BlahBlah
+
+ignore:
+  - README.md
+  - LICENSE
+  - .github
